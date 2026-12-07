@@ -71,27 +71,10 @@
     .card-body { max-width: 560px; margin: 16px auto 0; color: #475569; font-size: 16px; }
     .card-body p + p { margin-top: 10px; }
     .card-body strong, .whatsapp-note strong, .reminder-text strong { color: #0f172a; font-weight: 600; }
-    .calendar-mockup {
-      max-width: 440px; margin: 26px auto 0; background-color: #f8fafc;
-      border: 1px solid #e2e8f0; border-radius: 12px; padding: 18px; text-align: left;
+        .calendar-real-img {
+      display: block; max-width: 440px; width: 100%; margin: 26px auto 0;
+      border: 1px solid #e2e8f0; border-radius: 12px;
     }
-    .cal-header { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #e2e8f0; padding-bottom: 12px; }
-    .cal-label { font-size: 11px; color: #64748b; font-weight: 500; text-transform: uppercase; letter-spacing: 0.05em; }
-    .cal-title { font-size: 14px; font-weight: 600; color: #0f172a; margin-top: 2px; }
-    .cal-tag { background-color: #d1fae5; color: #065f46; font-size: 11px; font-weight: 600; padding: 3px 9px; border-radius: 5px; }
-    .cal-actions { margin-top: 16px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
-    .cal-add-btn {
-      position: relative; background-color: #ffffff; border: 2px solid #e11d48;
-      border-radius: 8px; padding: 7px 13px; font-size: 12px; font-weight: 600; color: #0f172a;
-    }
-    .click-badge {
-      position: absolute; top: -10px; right: -8px; background-color: #e11d48; color: #ffffff;
-      font-size: 9px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; padding: 2px 6px; border-radius: 4px;
-    }
-    .rsvp-group { display: flex; align-items: center; gap: 6px; font-size: 12px; }
-    .rsvp-label { color: #64748b; margin-right: 2px; }
-    .rsvp-yes { background-color: #0f172a; color: #ffffff; border: 2px solid #e11d48; border-radius: 6px; padding: 5px 11px; font-weight: 600; }
-    .rsvp-option { background-color: #ffffff; color: #64748b; border: 1px solid #cbd5e1; border-radius: 6px; padding: 5px 11px; }
     .email-btn {
       margin-top: 26px; display: inline-flex; align-items: center; justify-content: center; gap: 10px;
       width: 100%; background-color: #0f172a; color: #ffffff; border: none; border-radius: 12px;
@@ -212,27 +195,7 @@
           <p>Click <strong>&ldquo;Add to calendar&rdquo;</strong> and <strong>&ldquo;Yes&rdquo;</strong> on the invitation.</p>
         </div>
 
-        <div class="calendar-mockup">
-          <div class="cal-header">
-            <div>
-              <div class="cal-label">Calendar Invitation</div>
-              <div class="cal-title">MIIM Consulting — Growth &amp; Ad Audit</div>
-            </div>
-            <span class="cal-tag">Invite</span>
-          </div>
-          <div class="cal-actions">
-            <div class="cal-add-btn">
-              Add to calendar
-              <span class="click-badge">Click</span>
-            </div>
-            <div class="rsvp-group">
-              <span class="rsvp-label">Going?</span>
-              <span class="rsvp-yes">Yes</span>
-              <span class="rsvp-option">No</span>
-              <span class="rsvp-option">Maybe</span>
-            </div>
-          </div>
-        </div>
+                <img class="calendar-real-img" src="/images/calendar-invite-real.jpg" alt="Real calendar invitation for your MIIM Consulting call — tap Yes to confirm" />
 
         <button type="button" class="email-btn" onclick="openConfirmationEmail()">
           <svg width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
