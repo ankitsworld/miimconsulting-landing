@@ -3,7 +3,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { Calendar, Clock, Minus, Play, Plus, Search, Star, X, Zap } from 'lucide-react';
 
 const CTA_LINK = 'https://calendly.com/miim-info/30min';
-const WISTIA_MEDIA_ID = '[MEDIA-ID]';
+const WISTIA_MEDIA_ID = 'u61roarl1u';
 
 const fadeInUp = {
   initial: { opacity: 0, y: 24 },
